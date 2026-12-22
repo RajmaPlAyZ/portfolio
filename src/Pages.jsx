@@ -97,8 +97,8 @@ function About(props) {
           <h1>About me</h1>
         </div>
         <p>
-          I’m Aryan Kaul, a software engineer and founder of Avaris. I study computer science at Amity
-          University in Greater Noida.
+          I’m Aryan Kaul, a software engineer and Founder Of Code Brawlers Community. I study computer
+          science at Amity University in Greater Noida.
         </p>
         <p>
           I build native developer tools and web apps. I’m curious about what it takes to move a machine
@@ -131,8 +131,8 @@ function About(props) {
           <Switch>
             <Match when={section() === 'Experience'}>
               <section>
-                <h2>Avaris</h2>
-                <p>Founder and software engineer since August 2025</p>
+                <h2>Founder Of Code Brawlers Community</h2>
+                <p>I bring developers together to share projects and find collaborators.</p>
               </section>
               <section>
                 <h2>Variyas Labs</h2>

@@ -77,6 +77,11 @@ try {
       await fits()
     }
     await go('About me')
+    const founder = 'Founder Of Code Brawlers Community'
+    await page.getByRole('heading', { name: founder, exact: true }).waitFor()
+    assert((await page.locator('.about .column').innerText()).includes(founder))
+    assert((await page.locator('meta[name="description"]').getAttribute('content')).includes(founder))
+    await fits()
     await button('Enlarge portrait of Aryan Kaul').click()
     assert(await page.locator('.lightbox img').evaluate((el) => el.naturalWidth > 0))
     await button('Close portrait').click()
